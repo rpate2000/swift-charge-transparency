@@ -15,6 +15,9 @@ Open **CT-077**. The USD 15.00 credit gap has USD 9.00 of matched deduction evid
 | CT-152 | EUR 2.00 short credit remains unproven despite OUR and 71G; separate sender fee documented |
 | CT-203 | Claim exceeds observed short credit; suppress attribution and request corrected evidence |
 
+## Scenario controls
+Open **Run a what-if scenario** to independently edit the credit amount, switch its currency, or exclude the deduction evidence. An unexplained remainder never becomes a confirmed fee. A currency mismatch disables comparison, and exports made from edited scenarios are visibly marked as simulations. Use **Reset to reviewed case** to restore the original evidence.
+
 ## Run and verify
 ```sh
 python -m http.server 8080
